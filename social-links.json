@@ -1,0 +1,15 @@
+{
+  "project": "Bitcoin on BNB Smart Chain",
+  "symbol": "BTC",
+  "website": "TBD_SET_PROJECT_URL",
+  "x": "TBD_SET_X_URL",
+  "telegram": "TBD_SET_TELEGRAM_URL",
+  "discord": "TBD_SET_DISCORD_URL",
+  "github": "TBD_SET_GITHUB_URL",
+  "medium": "TBD_SET_MEDIUM_URL",
+  "docs": "TBD_SET_DOCS_URL",
+  "support": {
+    "email": "TBD_SET_SUPPORT_EMAIL",
+    "ticketUrl": "TBD_SET_SUPPORT_PORTAL_URL"
+  }
+}
